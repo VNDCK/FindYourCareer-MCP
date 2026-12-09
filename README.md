@@ -60,14 +60,20 @@ Your client opens a browser window on first use. Sign in to Find Your Career and
 | Tool | What it does |
 | --- | --- |
 | `search_jobs` | Searches current job listings by role, company, location, country, remote or onsite, seniority, salary and posting date. Up to 25 jobs per page. |
-| `get_job_details` | Returns the full description, requirements, benefits and application deadline of one job, with a link to it. |
+| `get_job_details` | Returns the full description, requirements, benefits and application deadline of one job, with the employer's application link. |
 | `get_new_jobs` | Lists the jobs that are new for your account since you last checked. |
 | `get_search_filters` | Returns the supported filter values: countries, currencies, work arrangements, employment types, levels. |
-| `get_usage` | Shows what your account can access and, with a Career Pass, how much of your allowance is used. |
+| `get_usage` | Shows what your account can access. |
+| `get_tracker` | Reads your saved jobs, statuses and custom columns. |
+| `track_job`, `remove_tracked_job` | Saves, updates or removes a job in your tracker when requested. |
+| `create_tracker_status`, `update_tracker_status`, `delete_tracker_status` | Manages your tracker statuses when requested. |
+| `create_tracker_column`, `update_tracker_column`, `delete_tracker_column` | Manages your tracker columns when requested. |
+| `get_job_alerts` | Reads your email job alerts and settings. |
+| `create_job_alert`, `update_job_alert`, `delete_job_alert`, `update_job_alert_settings` | Creates or manages your job alerts and email settings when requested. |
 | `get_subscription_options` | Shows the Career Pass plans available to your account, with prices and terms. |
 | `create_subscription_checkout` | Creates a Stripe checkout for a plan you chose. It does not charge you; you approve the payment in Stripe yourself. |
 
-The search and read tools are read-only. No tool applies to a job, messages an employer or stores a resume.
+Searches and job details record which jobs were returned for fair use. Tracker and job alert tools change your account only when requested. No tool applies to a job, messages an employer or stores a resume.
 
 ## Authentication
 
