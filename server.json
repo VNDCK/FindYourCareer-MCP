@@ -4,11 +4,27 @@
   "title": "Find Your Career",
   "description": "Search current job openings by role, country, remote and visa sponsorship; read full job details.",
   "websiteUrl": "https://findyourcareer.io",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://findyourcareer.io/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://findyourcareer.io/android-chrome-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://findyourcareer.io/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }
