@@ -1,8 +1,8 @@
 {
   "name": "findyourcareer",
   "displayName": "Find Your Career",
-  "version": "1.0.0",
-  "description": "Search current job openings by role, country, remote and visa sponsorship, and read full job details, through your Find Your Career account.",
+  "version": "1.1.0",
+  "description": "Find job openings, compare requirements and pay, save jobs to your tracker and manage email alerts with your Find Your Career account.",
   "author": {
     "name": "VNDCK Consulting BV",
     "email": "support@findyourcareer.io",
@@ -18,7 +18,6 @@
     "visa-sponsorship",
     "career"
   ],
-  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://findyourcareer.io/legal/privacy-policy",
   "supportUrl": "https://findyourcareer.io/about",
   "documentationUrl": "https://findyourcareer.io/integrations/mcp",
